@@ -4,6 +4,12 @@ An interactive, state-of-the-art AI image generation application built using **S
 
 The application allows users to generate custom-styled, high-resolution AI images with adjustable dimensions, background prompt enhancement keywords, and instant randomized prompts for creative inspiration.
 
+<p align="center">
+  <a href="https://drive.google.com/file/d/1ahPhm493ZpyE08_L8AYIMtQnYqvx4Nhp/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/🚀%20Launch%20Live%20Demo-Streamlit%20Cloud-FF4B4B?style=for-the-badge&logo=streamlit" alt="Live Demo">
+  </a>
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-FF4B4B?style=flat-square&logo=streamlit)
 ![Pollinations AI](https://img.shields.io/badge/API-Pollinations%20AI-blueviolet?style=flat-square)
